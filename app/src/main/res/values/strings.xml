@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">POF Sensor</string>
+
+    <!-- Main menu -->
+    <string name="menu_title">POF Biosensor</string>
+    <string name="menu_subtitle">Portable Optical Fiber Interrogation</string>
+    <string name="menu_make_photo">Make Photo</string>
+    <string name="menu_make_photo_sub">Start or manage a capture session</string>
+    <string name="menu_graphs">Make Graphs from Ready Photos</string>
+    <string name="menu_graphs_sub">Stored-session analysis and export</string>
+    <string name="menu_roi_setup">ROI Setup</string>
+    <string name="menu_roi_setup_sub">One-time alignment and ROI definition</string>
+
+    <!-- ROI Setup -->
+    <string name="roi_title">ROI Setup — Torch ON</string>
+    <string name="roi_instruction_live">Align the fiber in the 3D-printed holder until the light spot is centered. Torch stays ON while this screen is active.</string>
+    <string name="roi_instruction_frozen">Drag the rectangle to move. Drag any handle to resize. Tap Save Baseline when ROI is centered on the fiber light spot.</string>
+    <string name="roi_capture_reference">Capture Reference Frame</string>
+    <string name="roi_retake">Retake</string>
+    <string name="roi_save_baseline">Save Baseline</string>
+    <string name="roi_saved">Baseline saved to Documents/POFSensorApp/config/</string>
+
+    <!-- Permissions -->
+    <string name="perm_camera_required">Camera permission is required to run the ROI setup.</string>
+    <string name="perm_grant">Grant permission</string>
+    <string name="perm_storage_required">All-files access is required so session folders are visible in Samsung My Files.</string>
+    <string name="perm_open_settings">Open Settings</string>
+</resources>
